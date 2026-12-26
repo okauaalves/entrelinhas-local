@@ -34,6 +34,7 @@ Cada pista é `[imagem, pista, classe]`. Classes aceitas: `escola`, `turma`, `ho
 
 ## Limites
 
+- As regras cruzam escola com turma, e telefone ou e-mail repetidos, sempre em prints diferentes. `horario` é aceito, mas ainda não entra em nenhuma regra, e duas pistas no mesmo print não são cruzadas. Avise a pessoa para conferir esses casos.
 - A decisão é de quem publica e depende de quem vai ver a postagem.
 - Não tente descobrir quem é a pessoa nem pesquise as pistas.
 - Lista vazia significa só que essas regras não encontraram combinação. Não diga que a postagem é anônima. Termine com "Revise as cópias antes de publicar".
